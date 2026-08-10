@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>DeepSeek 翻译</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="logo">DS</span>
+    <span class="title">DeepSeek 翻译</span>
+  </div>
+  <div class="controls">
+    <select id="sourceLang"></select>
+    <span class="arrow">→</span>
+    <select id="targetLang"></select>
+  </div>
+  <textarea id="inputText" placeholder="输入要翻译的文本…"></textarea>
+  <button id="translateBtn">翻 译</button>
+  <div id="resultBox" class="result-box hidden">
+    <div class="result-header">
+      <span>翻译结果</span>
+      <button id="copyBtn">复制</button>
+    </div>
+    <div id="resultText" class="result-text"></div>
+  </div>
+  <div class="footer">
+    <button id="pageBtn">整页翻译当前页</button>
+    <a id="settingsLink" href="#">设置</a>
+  </div>
+  <div id="statusBar" class="status-bar hidden"></div>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

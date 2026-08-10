@@ -1,0 +1,161 @@
+:root {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: #141519;
+  color: #e6e8ee;
+  font-size: 14px;
+}
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+h1 {
+  font-size: 24px;
+  margin-bottom: 24px;
+  color: #d7dbe6;
+}
+.card {
+  background: #1b1c21;
+  border: 1px solid #2f3138;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+.card h2 {
+  font-size: 15px;
+  color: #7a8cff;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #2f3138;
+}
+.field {
+  margin-bottom: 16px;
+}
+.field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #c8ccd6;
+}
+.field input[type="text"],
+.field input[type="password"],
+.field select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #3a3c44;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #26272c;
+  color: #e6e8ee;
+}
+.field input:focus,
+.field select:focus {
+  border-color: #4d6bfe;
+  box-shadow: 0 0 0 3px rgba(77, 107, 254, 0.2);
+}
+.field input[type="range"] {
+  width: 80%;
+  vertical-align: middle;
+  accent-color: #4d6bfe;
+}
+.field .value {
+  margin-left: 10px;
+  color: #7a8cff;
+  font-weight: 600;
+}
+.hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #8a8f9b;
+  line-height: 1.6;
+}
+.hint a {
+  color: #7a8cff;
+}
+.key-row {
+  display: flex;
+  gap: 8px;
+}
+.key-row input {
+  flex: 1;
+}
+button {
+  font-family: inherit;
+}
+button.mini {
+  padding: 8px 14px;
+  border: 1px solid #3a3c44;
+  background: #26272c;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #c8ccd6;
+  font-size: 13px;
+}
+button.mini:hover {
+  background: #2f323b;
+  color: #7a8cff;
+}
+button.primary {
+  padding: 10px 24px;
+  background: #4d6bfe;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.primary:hover {
+  background: #3b55d8;
+}
+button.primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.test-result {
+  margin-left: 12px;
+  font-size: 13px;
+}
+.test-result.ok {
+  color: #4cd06d;
+}
+.test-result.fail {
+  color: #f08a8e;
+}
+.checkbox {
+  margin-bottom: 12px;
+}
+.switch-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #c8ccd6;
+}
+.switch-label input {
+  width: 18px;
+  height: 18px;
+  accent-color: #4d6bfe;
+  cursor: pointer;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.save-msg {
+  font-size: 13px;
+}
+.save-msg.ok {
+  color: #4cd06d;
+}

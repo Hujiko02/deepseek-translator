@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>DeepSeek 翻译 - 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>DeepSeek 翻译设置</h1>
+
+    <section class="card">
+      <h2>API 配置</h2>
+      <div class="field">
+        <label for="apiKey">API Key</label>
+        <div class="key-row">
+          <input type="password" id="apiKey" placeholder="sk-..." autocomplete="off">
+          <button id="toggleKey" class="mini">显示</button>
+        </div>
+        <p class="hint">在 <a href="https://platform.deepseek.com/api_keys" target="_blank">platform.deepseek.com</a> 申请。API Key 仅保存在你本机的浏览器中。</p>
+      </div>
+      <div class="field">
+        <label for="baseUrl">API 地址</label>
+        <input type="text" id="baseUrl" placeholder="https://api.deepseek.com">
+      </div>
+      <div class="field">
+        <label for="model">模型</label>
+        <select id="model">
+          <option value="deepseek-v4-flash">deepseek-v4-flash（快，推荐）</option>
+          <option value="deepseek-v4-pro">deepseek-v4-pro（更强）</option>
+        </select>
+      </div>
+      <div class="field">
+        <button id="testBtn" class="primary">测试连接</button>
+        <span id="testResult" class="test-result"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>翻译设置</h2>
+      <div class="field">
+        <label for="sourceLang">源语言</label>
+        <select id="sourceLang"></select>
+      </div>
+      <div class="field">
+        <label for="targetLang">目标语言</label>
+        <select id="targetLang"></select>
+      </div>
+      <div class="field">
+        <label for="temperature">温度（0-2，越低越稳定）</label>
+        <input type="range" id="temperature" min="0" max="2" step="0.1">
+        <span id="tempValue" class="value"></span>
+      </div>
+      <div class="field checkbox">
+        <label class="switch-label">
+          <input type="checkbox" id="thinking">
+          <span>启用深度思考模式（更慢更贵，翻译更精细）</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>交互设置</h2>
+      <div class="field checkbox">
+        <label class="switch-label">
+          <input type="checkbox" id="contextMenu">
+          <span>启用右键菜单（翻译选中文本 / 翻译整个页面）</span>
+        </label>
+      </div>
+      <p class="hint">划词后按键盘 <b>T</b> 键即可翻译选中的文本。</p>
+    </section>
+
+    <div class="actions">
+      <button id="saveBtn" class="primary">保存设置</button>
+      <span id="saveMsg" class="save-msg"></span>
+    </div>
+  </div>
+  <script src="shared.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
