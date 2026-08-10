@@ -7,7 +7,10 @@
   padding: 0;
 }
 body {
-  width: 420px;
+  width: 340px;
+  min-height: 508px;
+  display: flex;
+  flex-direction: column;
   font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
   background: #1b1c21;
   color: #e6e8ee;
@@ -18,22 +21,16 @@ body {
   align-items: center;
   gap: 10px;
   padding: 14px 16px;
-  background: linear-gradient(135deg, #4d6bfe, #7a5cff);
+  background: #537BEC;
   color: #fff;
 }
 .logo {
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 13px;
 }
 .title {
-  font-weight: 600;
+  font-weight: 800;
   font-size: 16px;
 }
 .controls {
@@ -56,9 +53,10 @@ body {
 }
 #inputText {
   display: block;
+  flex: 1;
   width: calc(100% - 32px);
   margin: 12px 16px;
-  min-height: 100px;
+  min-height: 120px;
   padding: 10px;
   border: 1px solid #3a3c44;
   border-radius: 8px;
@@ -70,7 +68,7 @@ body {
   outline: none;
 }
 #inputText:focus {
-  border-color: #4d6bfe;
+  border-color: #537BEC;
   box-shadow: 0 0 0 3px rgba(77, 107, 254, 0.2);
 }
 #translateBtn {
@@ -78,7 +76,7 @@ body {
   width: calc(100% - 32px);
   margin: 0 16px 12px;
   padding: 10px;
-  background: #4d6bfe;
+  background: #537BEC;
   color: #fff;
   border: none;
   border-radius: 8px;
@@ -108,13 +106,13 @@ body {
   background: #202127;
   border-bottom: 1px solid #3a3c44;
   font-weight: 600;
-  color: #7a8cff;
+  color: #537BEC;
   font-size: 13px;
 }
 .result-header button {
   border: none;
   background: #33353d;
-  color: #7a8cff;
+  color: #537BEC;
   padding: 3px 10px;
   border-radius: 4px;
   cursor: pointer;
@@ -135,11 +133,12 @@ body {
   justify-content: space-between;
   padding: 10px 16px;
   border-top: 1px solid #2f3138;
+  margin-top: auto;
 }
 .footer button {
   border: 1px solid #3a3c44;
   background: #26272c;
-  color: #7a8cff;
+  color: #537BEC;
   padding: 6px 12px;
   border-radius: 6px;
   cursor: pointer;
@@ -154,7 +153,7 @@ body {
   font-size: 13px;
 }
 .footer a:hover {
-  color: #7a8cff;
+  color: #537BEC;
 }
 .status-bar {
   padding: 8px 16px;
@@ -164,7 +163,7 @@ body {
   border-top: 1px solid #5a3036;
 }
 .status-bar.loading {
-  color: #7a8cff;
+  color: #537BEC;
   background: #20242e;
   border-top-color: #3a3c44;
 }

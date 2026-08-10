@@ -31,7 +31,7 @@ h1 {
 }
 .card h2 {
   font-size: 15px;
-  color: #7a8cff;
+  color: #537BEC;
   margin-bottom: 16px;
   padding-bottom: 10px;
   border-bottom: 1px solid #2f3138;
@@ -59,17 +59,17 @@ h1 {
 }
 .field input:focus,
 .field select:focus {
-  border-color: #4d6bfe;
+  border-color: #537BEC;
   box-shadow: 0 0 0 3px rgba(77, 107, 254, 0.2);
 }
 .field input[type="range"] {
   width: 80%;
   vertical-align: middle;
-  accent-color: #4d6bfe;
+  accent-color: #537BEC;
 }
 .field .value {
   margin-left: 10px;
-  color: #7a8cff;
+  color: #537BEC;
   font-weight: 600;
 }
 .hint {
@@ -79,7 +79,7 @@ h1 {
   line-height: 1.6;
 }
 .hint a {
-  color: #7a8cff;
+  color: #537BEC;
 }
 .key-row {
   display: flex;
@@ -102,11 +102,11 @@ button.mini {
 }
 button.mini:hover {
   background: #2f323b;
-  color: #7a8cff;
+  color: #537BEC;
 }
 button.primary {
   padding: 10px 24px;
-  background: #4d6bfe;
+  background: #537BEC;
   color: #fff;
   border: none;
   border-radius: 8px;
@@ -145,7 +145,7 @@ button.primary:disabled {
 .switch-label input {
   width: 18px;
   height: 18px;
-  accent-color: #4d6bfe;
+  accent-color: #537BEC;
   cursor: pointer;
 }
 .actions {

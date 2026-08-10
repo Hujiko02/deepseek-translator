@@ -13,20 +13,10 @@
 
 ## 安装
 
-### 方式一：加载源码（开发者模式）
-
 1. 下载或克隆本仓库
 2. 打开 Chrome，进入 `chrome://extensions`
 3. 打开右上角「开发者模式」
 4. 点击「加载已解压的扩展程序」，选择 `src/` 目录
-
-### 方式二：打包 .crx
-
-1. 安装依赖：`pip3 install cryptography`
-2. 运行 `python3 tools/pack_crx.py` 生成 `dist/deepseek-translator.crx` 与扩展 ID
-3. 打开 `chrome://extensions`，开启开发者模式，将 `.crx` 拖入页面即可安装
-
-> 生成的 `deepseek-translator.pem` 是扩展的签名私钥，请务必妥善保管，不要提交到代码仓库。
 
 ## 配置
 
@@ -64,12 +54,10 @@ src/
 └── icons/           # 插件图标
 ```
 
-### 打包
+### 图标
 
 ```bash
-python3 tools/gen_icons.py     # 重新生成图标（可选）
-python3 tools/pack_crx.py      # 生成 dist/*.zip 和 *.crx
-python3 tools/pack_crx.py --zip  # 仅生成 zip
+python3 tools/gen_icons.py     # 重新生成 src/icons/ 下的 PNG 图标（可选）
 ```
 
 ## 隐私说明

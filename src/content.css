@@ -26,7 +26,7 @@
 #ds-translate-bubble .ds-bubble-title {
   font-weight: 600;
   font-size: 14px;
-  color: #7a8cff;
+  color: #537BEC;
 }
 #ds-translate-bubble .ds-bubble-actions button {
   border: none;
@@ -120,7 +120,7 @@ body.ds-show-original .ds-translate-block .ds-translation {
   background: rgba(255, 255, 255, 0.22);
 }
 #ds-page-bar .ds-page-toggle {
-  background: #4d6bfe;
+  background: #537BEC;
 }
 #ds-page-bar .ds-page-toggle:hover {
   background: #3b55d8;
@@ -135,7 +135,7 @@ body.ds-show-original .ds-translate-block .ds-translation {
   top: 8px;
   right: 16px;
   z-index: 2147483645;
-  background: #4d6bfe;
+  background: #537BEC;
   color: #fff;
   border: none;
   border-radius: 6px;
