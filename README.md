@@ -54,12 +54,6 @@ src/
 └── icons/           # 插件图标
 ```
 
-### 图标
-
-```bash
-python3 tools/gen_icons.py     # 重新生成 src/icons/ 下的 PNG 图标（可选）
-```
-
 ## 隐私说明
 
 - API Key 仅保存在你本机的 `chrome.storage.local`，不会上传到任何第三方
